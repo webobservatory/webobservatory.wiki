@@ -21,3 +21,6 @@ Web Observatory software supports OpenId Connect protocol for authentication. Th
 ### Existing Users
 
 1. **Login**
+
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/Login%20page.jpg" width="600"> </img>
+

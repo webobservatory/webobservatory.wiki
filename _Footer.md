@@ -1,1 +1,1 @@
-More questions look into FAQs
+More questions write to us.

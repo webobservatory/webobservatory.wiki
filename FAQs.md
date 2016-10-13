@@ -1,5 +1,7 @@
 _* What is a Web Observatory_
 
+<code>Web Observatory is a global catalogue of datasets, applications, projects related to various dimensions of Web Science.</code>
+
 _* Which are the other Web Observatory nodes_
 
 <code>The network web observatory node comprises of nodes listed [here.](http://index.webobservatory.org/)</code>

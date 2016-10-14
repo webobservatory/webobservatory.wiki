@@ -10,4 +10,4 @@ You can also view the datasets in order of last accessed under the `Recent Datas
 * _Request Access to Dataset(s)_
 Once you select a dataset from the list of available datasets, you are redirected to the 
 * _Add New Dataset(s)_
-* _Query Available Datasets_
+

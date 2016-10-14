@@ -18,8 +18,6 @@ _* Who can use application contributed by me _
 
 <code>Based on the permissions given to the application, the **registered users** on a Web Observatory can access and use your application. </code> 
 
-_* Can the user requesting my data republish it/edit the existing data_
-
 _* Can I control the visibility of my artefacts on a Web Observatory_
 
 <code>Yes you can edit the visibility datasets/applications and projects. You can also remove a shared dataset/application or project.</code>

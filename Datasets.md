@@ -8,6 +8,6 @@ You can also view the datasets in order of last accessed under the `Recent Datas
 <img src= "https://github.com/webobservatory/webobservatory/blob/imgs_docs/recent_datasets.jpg" width="600"></img>
 
 * _Request Access to Dataset(s)_
-Once you select a dataset you can se e
+Once you select a dataset from the list of available datasets, you are redirected to the 
 * _Add New Dataset(s)_
 * _Query Available Datasets_

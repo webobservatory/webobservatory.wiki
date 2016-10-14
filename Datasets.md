@@ -9,5 +9,12 @@ You can also view the datasets in order of last accessed under the `Recent Datas
 
 * _Request Access to Dataset(s)_
 Once you select a dataset from the list of available datasets, you are redirected to the 
-* _Add New Dataset(s)_
 
+* _Add New Dataset(s)_
+<code>You can add a new dataset, by simply clicking _ADD_ button over the list of datasets and you will be redirected to the web page with the details to add your dataset on the Web Observatory.</code>
+
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset1.png" width=600></img>
+
+<code>You can add the metadata for your dataset such as the name, instructions to access, its distribution(s), other related datasets that are already listed in the Web Observatory, its license and access permissions. </code>
+
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset2.1.png" width=600></img>

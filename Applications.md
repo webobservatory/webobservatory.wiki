@@ -28,6 +28,8 @@
 
 <code>You may upload the source code directly to the Web Observatory or may upload a URL of the application deployed or available on a third party platform. You may associate related datasets with a given application.</code>
 
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_app2.png" width="600"></img>
+
 *  **Request Access to Application(s)**
 
 <code>To be Updated...</code>

@@ -22,8 +22,14 @@
 
 *  **Add New Application(s)**
 
-<code> A user can add a new application </code>
+<code> A user can add a new application by selecting _Applications_ from the side pane and then clicking _ADD_, this redirects you to the metadata form for uploading an app.</code>
+
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_app1.png" width="600"></img>
+
+<code>You may upload the source code directly to the Web Observatory or may upload a URL of the application deployed or available on a third party platform. You may associate related datasets with a given application.</code>
+
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_app2.png" width="600"></img>
 
 *  **Request Access to Application(s)**
 
-<code></code>
+<code>To be Updated...</code>

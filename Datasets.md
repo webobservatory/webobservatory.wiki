@@ -15,6 +15,6 @@ Once you select a dataset from the list of available datasets, you are redirecte
 
 <img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset1.png" width=600></img>
 
-<code>You can add the metadata for your dataset such as the name, instructions to access, its distribution(s), other related datasets that are already listed in the Web Observatory, its license and access permissions. </code>
+<code>You can add the meta-data for your dataset such as the name, instructions to access, its distribution(s), other related datasets that are already listed in the Web Observatory, its license and access permissions. Once you fill in the details you can submit the dataset to the Web Observatory </code>
 
 <img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset2.1.png" width=600></img>

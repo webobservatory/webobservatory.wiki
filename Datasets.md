@@ -8,13 +8,14 @@ You can also view the datasets in order of last accessed under the `Recent Datas
 <img src= "https://github.com/webobservatory/webobservatory/blob/imgs_docs/recent_datasets.jpg" width="600"></img>
 
 * _Add New Dataset(s)_
-<code>You can add a new dataset, by simply selecting _Datasets_ from the side pane on the screen and clicking _ADD_ button over the list of datasets and you will be redirected to the web page with the details to add your dataset on the Web Observatory.</code>
+
+You can add a new dataset, by simply selecting _Datasets_ from the side pane on the screen and clicking _ADD_ button over the list of datasets and you will be redirected to the web page with the details to add your dataset on the Web Observatory.
 
 <img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset1.png" width=600></img>
 
-<code>You can add the meta-data for your dataset such as the name, instructions to access, its distribution(s), other related datasets that are already listed in the Web Observatory, its license and access permissions. Once you fill in the details you can submit the dataset to the Web Observatory </code>
+You can add the meta-data for your dataset such as the name, instructions to access, its distribution(s), other related datasets that are already listed in the Web Observatory, its license and access permissions. Once you fill in the details you can submit the dataset to the Web Observatory.
 
-<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset2.1.png" width=600></img>
+<img src="https://github.com/webobservatory/webobservatory/blob/imgs_docs/add_dataset2.2.png" width=600></img>
 
 * _Request Access to Dataset(s)_
-<code>To be Updated...</code>
+_To be Updated..._
